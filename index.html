@@ -65,7 +65,7 @@ function render() {
  const p=parts(Date.now());
  document.body.classList.toggle("live",p.delta>=0);
  document.querySelector('meta[name="theme-color"]').content=p.delta<0?"#2E2729":"#F4EEE5";
- document.getElementById("status").textContent=p.delta<0?"Countdown zur Stunde Null":"Seit Stunde Null";
+ document.getElementById("status").textContent=p.delta<0?"Countdown zur Stunde Null":"Eine neue Zeitrechnung beginnt!";
  for(const [id,n] of [["y",p.years],["mo",p.months],["w",p.weeks],["d",p.days],["h",p.hours],["m",p.minutes],["s",p.seconds],["ms",p.ms]]) document.getElementById(id).textContent=String(n).padStart(id==="y"?4:id==="ms"?3:2,"0");
  const ordinal=document.getElementById("ordinal");
  ordinal.hidden=p.ordinal===null;
